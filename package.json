@@ -1,16 +1,16 @@
 {
-  "name": "track-oot_Docs",
+  "name": "track-oot_docs",
   "version": "0.0.0",
   "description": "Documentation for Track-OOT",
   "author": "Denis Weiß (ZidArgs)",
-  "license": "MIT",
-  "homepage": "https://github.com/GameStateTracker/Track-OOT_Docs",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/GameStateTracker/TrackOOT_Docs",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com:GameStateTracker/Track-OOT_Docs.git"
+    "url": "git+ssh://git@github.com:GameStateTracker/TrackOOT_Docs.git"
   },
   "bugs": {
-    "url": "https://github.com/GameStateTracker/Track-OOTDocs/issues"
+    "url": "https://github.com/GameStateTracker/TrackOOT_Docs/issues"
   },
   "type": "module",
   "dependencies": {},
